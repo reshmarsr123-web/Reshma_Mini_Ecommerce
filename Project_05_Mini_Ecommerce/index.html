@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase | Mini Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#">ShopEase<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#products">Products</a>
+      <a href="#cart">My Cart <span class="cart-count" id="cart-count">0</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">YOUR EVERYDAY STORE</p>
+        <h1>Find something<br><span>you'll love.</span></h1>
+        <p class="hero-copy">Simple picks for your desk, home and daily routine.</p>
+        <a class="primary-link" href="#products">Explore products</a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><span>🛍️</span></div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="section-heading">
+        <div><p class="eyebrow">OUR COLLECTION</p><h2>Featured products</h2></div>
+        <p class="muted">Choose your favourites and add them to your cart.</p>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="section cart-section" id="cart">
+      <div class="section-heading">
+        <div><p class="eyebrow">YOUR SELECTION</p><h2>Shopping cart</h2></div>
+        <button class="text-button" id="clear-cart" type="button">Clear cart</button>
+      </div>
+      <div class="cart-layout">
+        <div class="cart-items" id="cart-items">
+          <p class="empty-cart">Your cart is empty. Add a product to get started!</p>
+        </div>
+        <aside class="summary">
+          <h3>Order summary</h3>
+          <div class="summary-line"><span>Subtotal</span><strong id="subtotal">₹0.00</strong></div>
+          <div class="summary-line"><span>Delivery</span><strong id="delivery">₹0.00</strong></div>
+          <div class="summary-line grand-total"><span>Total</span><strong id="total">₹0.00</strong></div>
+          <button class="checkout-button" id="checkout-button" type="button" disabled>Preview checkout</button>
+          <p class="demo-note">Demo checkout only — no payment is collected.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="checkout-dialog" class="checkout-dialog">
+    <button class="close-dialog" id="close-dialog" aria-label="Close" type="button">×</button>
+    <p class="eyebrow">ORDER PREVIEW</p>
+    <h2>You're all set!</h2>
+    <p class="muted">This is a demonstration checkout. No payment has been taken.</p>
+    <div id="checkout-details"></div>
+    <button class="checkout-button" id="finish-button" type="button">Done</button>
+  </dialog>
+
+  <footer><p>© 2026 ShopEase. Student mini e-commerce project.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
